@@ -1,8 +1,8 @@
 import {
   addLine, cartCount, cartTotal, describeSelections, formatOrder, lineTotal, setQty,
   validateCustomer, validateSelections,
-} from './cart.js'
-import { LIFF_ID, SHOP_NAME } from './config.js'
+} from './cart.js?v=bc8d6b44'
+import { LIFF_ID, SHOP_NAME } from './config.js?v=bc8d6b44'
 
 const $ = id => document.getElementById(id)
 const STORAGE_KEY = 'studio-tokyo-cart'
@@ -397,7 +397,7 @@ const lineReady = initLine()
 
 updateTotals()
 try {
-  const response = await fetch('./menu.json')
+  const response = await fetch('./menu.json?v=bc8d6b44')
   if (!response.ok) throw new Error('menu unavailable')
   renderMenu(await response.json())
 } catch {

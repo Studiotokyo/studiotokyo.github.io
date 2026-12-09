@@ -5,7 +5,7 @@ import {
   pickRecommended,
   activeDelivery,
   priceText,
-} from './home-data.js'
+} from './home-data.js?v=bc8d6b44'
 
 const SVG_NS = 'http://www.w3.org/2000/svg'
 
@@ -97,7 +97,7 @@ function fillMenu(items) {
 
 async function loadMenu() {
   try {
-    const response = await fetch('./order/menu.json')
+    const response = await fetch('./order/menu.json?v=bc8d6b44')
     if (!response.ok) return
     const menu = await response.json()
     addPromosToMarquee(promoNames(menu))
