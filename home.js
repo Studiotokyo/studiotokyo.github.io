@@ -127,6 +127,26 @@ if (reduceMotion && heroVideo) {
   heroVideo.controls = true
 }
 
+// The step clips play only while they are on screen; with reduced motion they stay as stills with controls.
+const stepVideos = [...document.querySelectorAll('.step-video')]
+if (reduceMotion) {
+  for (const video of stepVideos) video.controls = true
+} else if ('IntersectionObserver' in window) {
+  const clipObserver = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      const video = entry.target
+      if (!entry.isIntersecting) {
+        video.pause()
+        continue
+      }
+      video.muted = true
+      const started = video.play()
+      if (started && typeof started.catch === 'function') started.catch(() => {})
+    }
+  }, { threshold: 0.35 })
+  for (const video of stepVideos) clipObserver.observe(video)
+}
+
 const revealItems = [...document.querySelectorAll('.reveal')]
 if ('IntersectionObserver' in window && !reduceMotion) {
   const revealObserver = new IntersectionObserver((entries, observer) => {

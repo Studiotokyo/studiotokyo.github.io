@@ -375,13 +375,14 @@ h1 {
   text-decoration: none;
 }
 
+/* The shop's menu pictures are mostly 3:4 portraits, some square: show each one whole. */
 .dish img {
   width: 100%;
-  aspect-ratio: 1;
+  aspect-ratio: 3 / 4;
   border: 3px solid var(--ink);
   border-radius: 22px;
-  background: var(--butter);
-  object-fit: cover;
+  background: var(--paper);
+  object-fit: contain;
 }
 
 .dish-name { font: 600 16px/1.3 var(--font-display); }
@@ -436,7 +437,9 @@ h1 {
   box-shadow: 5px 5px 0 var(--brown);
 }
 
-.step-frame img {
+.step-frame img,
+.step-frame video {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
