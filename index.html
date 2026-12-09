@@ -3,104 +3,346 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#FFFDF7">
-  <title>Studio Tokyo สตูดิโอ โตเกียว</title>
+  <title>Studio Tokyo สตูดิโอ โตเกียว | ขนมโตเกียวไส้ทะลัก</title>
+  <meta name="description" content="ขนมโตเกียวไส้ทะลัก ทำสดหน้าเตาทีละออเดอร์ ทั้งไส้หวานและไส้คาว สั่งออนไลน์หรือแวะมาที่ร้าน Studio Tokyo">
+  <meta name="theme-color" content="#FFEDB9">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+  <meta property="og:title" content="Studio Tokyo สตูดิโอ โตเกียว | ขนมโตเกียวไส้ทะลัก">
+  <meta property="og:description" content="ขนมโตเกียวไส้ทะลัก ทำสดหน้าเตาทีละออเดอร์ ทั้งไส้หวานและไส้คาว สั่งออนไลน์หรือแวะมาที่ร้าน Studio Tokyo">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://studiotokyo.github.io/">
+  <meta property="og:image" content="https://studiotokyo.github.io/assets/og.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&amp;family=IBM+Plex+Sans+Thai:wght@400;500&amp;family=Mitr:wght@400;500&amp;display=swap">
-  <link rel="stylesheet" href="./app.css">
-  <script type="module" src="./app.js"></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&amp;family=IBM+Plex+Sans+Thai:wght@400;500&amp;family=Mali:wght@500;700&amp;family=Mitr:wght@500;600&amp;display=swap">
+  <link rel="stylesheet" href="./home.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script type="module" src="./home.js"></script>
 </head>
 <body>
-  <div class="page">
-    <header class="shop-header">
-      <h1 class="wordmark" lang="en">
-        <svg viewBox="0 0 128 116" width="132" role="img" aria-label="Studio Tokyo">
-          <defs>
-            <g id="flower">
-              <circle cx="64" cy="35" r="27" />
-              <circle cx="89" cy="53" r="27" />
-              <circle cx="80" cy="83" r="27" />
-              <circle cx="48" cy="83" r="27" />
-              <circle cx="39" cy="53" r="27" />
-              <circle cx="64" cy="62" r="27" />
-            </g>
-          </defs>
-          <use class="flower" href="#flower" />
+  <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <g id="flower">
+        <circle cx="64" cy="35" r="27"></circle>
+        <circle cx="89" cy="53" r="27"></circle>
+        <circle cx="80" cy="83" r="27"></circle>
+        <circle cx="48" cy="83" r="27"></circle>
+        <circle cx="39" cy="53" r="27"></circle>
+        <circle cx="64" cy="62" r="27"></circle>
+      </g>
+    </defs>
+  </svg>
+
+  <header class="top gingham">
+    <div class="wrap top-inner">
+      <a class="brand" href="./" aria-label="Studio Tokyo">
+        <svg class="wordmark" viewBox="0 0 128 116" width="72" height="65" aria-hidden="true" focusable="false">
+          <use class="flower" href="#flower"></use>
           <text x="64" y="55" font-size="29">studio</text>
           <text x="64" y="79" font-size="25">Tokyo</text>
         </svg>
-      </h1>
-      <p class="shop-caption" lang="en">Little Tokyo Pancake Studio</p>
-    </header>
-    <p id="promos" class="promos" hidden></p>
-    <nav id="categories" class="categories" aria-label="หมวดหมู่เมนู" hidden></nav>
-    <main id="menu" class="menu" aria-label="เมนู">
-      <p role="status">กำลังโหลดเมนู…</p>
-    </main>
-    <footer id="mock-tag" class="mock-tag" hidden>โหมดทดลอง</footer>
-    <div class="cart-bar">
-      <button id="open-cart" class="primary cart-action" type="button">
-        <span class="cart-label">ตะกร้า <span id="cart-count">0 ชิ้น</span></span>
-        <span id="cart-total" class="price">฿0</span>
-      </button>
+      </a>
+      <nav class="top-nav" aria-label="เมนูหลัก">
+        <a href="#menu">เมนู</a>
+        <a href="#visit">พิกัดร้าน</a>
+        <a class="btn btn-primary btn-small top-order" href="./order/">สั่งเลย</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero gingham" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-panel reveal">
+        <p class="eyebrow">Little Tokyo Pancake Studio</p>
+        <h1 id="hero-title">ขนมโตเกียว<br><span class="mark">ไส้ทะลัก</span></h1>
+        <p class="lede">ทำสดหน้าเตาทีละออเดอร์ ทั้งไส้หวานและไส้คาว ไส้แน่นทุกคำ</p>
+        <div class="hero-actions">
+          <a id="hero-order" class="btn btn-primary" href="./order/">สั่งโตเกียว</a>
+          <a class="btn btn-light" href="#menu">ดูเมนูแนะนำ</a>
+        </div>
+        <p class="hero-meta">เปิด 10:00–18:00 · ใช้เวลาทำ 5–10 นาทีต่อออเดอร์</p>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="frame hero-frame">
+          <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="./assets/video/hero-poster.jpg" width="540" height="960" aria-label="วิดีโอตอนทำขนมโตเกียวที่ร้าน">
+            <source src="./assets/video/hero.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="star-badge" aria-hidden="true">
+          <svg viewBox="0 0 100 100" focusable="false">
+            <path d="M50 6 L61 36 L93 38 L68 58 L77 90 L50 72 L23 90 L32 58 L7 38 L39 36 Z" fill="#623C27" stroke="#623C27" stroke-width="12" stroke-linejoin="round"></path>
+          </svg>
+          <span class="star-text">ทำสด<br>หน้าเตา</span>
+        </div>
+        <img class="hero-roll sticker" src="./assets/art/roll-bag.png" width="400" height="310" alt="" aria-hidden="true">
+        <img class="hero-eggs sticker" src="./assets/art/eggs.png" width="402" height="305" alt="" aria-hidden="true">
+      </div>
+    </div>
+    <div class="scallop scallop-bottom scallop-brown" aria-hidden="true"></div>
+  </section>
+
+  <div class="marquee" aria-label="จุดเด่นของร้าน">
+    <div class="marquee-track">
+      <div class="marquee-group">
+        <span>ไส้หวาน</span>
+        <svg class="marquee-flower" viewBox="0 0 128 116" width="16" height="16" aria-hidden="true" focusable="false">
+          <circle cx="64" cy="35" r="27"></circle>
+          <circle cx="89" cy="53" r="27"></circle>
+          <circle cx="80" cy="83" r="27"></circle>
+          <circle cx="48" cy="83" r="27"></circle>
+          <circle cx="39" cy="53" r="27"></circle>
+          <circle cx="64" cy="62" r="27"></circle>
+        </svg>
+        <span>ไส้คาว</span>
+        <svg class="marquee-flower" viewBox="0 0 128 116" width="16" height="16" aria-hidden="true" focusable="false">
+          <circle cx="64" cy="35" r="27"></circle>
+          <circle cx="89" cy="53" r="27"></circle>
+          <circle cx="80" cy="83" r="27"></circle>
+          <circle cx="48" cy="83" r="27"></circle>
+          <circle cx="39" cy="53" r="27"></circle>
+          <circle cx="64" cy="62" r="27"></circle>
+        </svg>
+        <span>ทำสดทุกออเดอร์</span>
+        <svg class="marquee-flower" viewBox="0 0 128 116" width="16" height="16" aria-hidden="true" focusable="false">
+          <circle cx="64" cy="35" r="27"></circle>
+          <circle cx="89" cy="53" r="27"></circle>
+          <circle cx="80" cy="83" r="27"></circle>
+          <circle cx="48" cy="83" r="27"></circle>
+          <circle cx="39" cy="53" r="27"></circle>
+          <circle cx="64" cy="62" r="27"></circle>
+        </svg>
+        <span>Filled with happiness</span>
+        <svg class="marquee-flower" viewBox="0 0 128 116" width="16" height="16" aria-hidden="true" focusable="false">
+          <circle cx="64" cy="35" r="27"></circle>
+          <circle cx="89" cy="53" r="27"></circle>
+          <circle cx="80" cy="83" r="27"></circle>
+          <circle cx="48" cy="83" r="27"></circle>
+          <circle cx="39" cy="53" r="27"></circle>
+          <circle cx="64" cy="62" r="27"></circle>
+        </svg>
+      </div>
+      <div class="marquee-group" aria-hidden="true">
+        <span>ไส้หวาน</span>
+        <svg class="marquee-flower" viewBox="0 0 128 116" width="16" height="16" aria-hidden="true" focusable="false">
+          <circle cx="64" cy="35" r="27"></circle>
+          <circle cx="89" cy="53" r="27"></circle>
+          <circle cx="80" cy="83" r="27"></circle>
+          <circle cx="48" cy="83" r="27"></circle>
+          <circle cx="39" cy="53" r="27"></circle>
+          <circle cx="64" cy="62" r="27"></circle>
+        </svg>
+        <span>ไส้คาว</span>
+        <svg class="marquee-flower" viewBox="0 0 128 116" width="16" height="16" aria-hidden="true" focusable="false">
+          <circle cx="64" cy="35" r="27"></circle>
+          <circle cx="89" cy="53" r="27"></circle>
+          <circle cx="80" cy="83" r="27"></circle>
+          <circle cx="48" cy="83" r="27"></circle>
+          <circle cx="39" cy="53" r="27"></circle>
+          <circle cx="64" cy="62" r="27"></circle>
+        </svg>
+        <span>ทำสดทุกออเดอร์</span>
+        <svg class="marquee-flower" viewBox="0 0 128 116" width="16" height="16" aria-hidden="true" focusable="false">
+          <circle cx="64" cy="35" r="27"></circle>
+          <circle cx="89" cy="53" r="27"></circle>
+          <circle cx="80" cy="83" r="27"></circle>
+          <circle cx="48" cy="83" r="27"></circle>
+          <circle cx="39" cy="53" r="27"></circle>
+          <circle cx="64" cy="62" r="27"></circle>
+        </svg>
+        <span>Filled with happiness</span>
+        <svg class="marquee-flower" viewBox="0 0 128 116" width="16" height="16" aria-hidden="true" focusable="false">
+          <circle cx="64" cy="35" r="27"></circle>
+          <circle cx="89" cy="53" r="27"></circle>
+          <circle cx="80" cy="83" r="27"></circle>
+          <circle cx="48" cy="83" r="27"></circle>
+          <circle cx="39" cy="53" r="27"></circle>
+          <circle cx="64" cy="62" r="27"></circle>
+        </svg>
+      </div>
     </div>
   </div>
 
-  <dialog id="item-sheet" aria-labelledby="item-title">
-    <div class="sheet-heading">
-      <h2 id="item-title"></h2>
-      <button class="close" type="button" aria-label="ปิด" autofocus>×</button>
-    </div>
-    <form id="item-form" class="sheet-body">
-      <div id="item-options"></div>
-      <div class="line-between">
-        <span>จำนวน</span>
-        <div id="item-qty"></div>
+  <section id="menu" class="menu" aria-labelledby="menu-title" hidden>
+    <div class="wrap">
+      <div class="section-head menu-head reveal">
+        <div>
+          <p class="eyebrow">ร้านแนะนำ</p>
+          <h2 id="menu-title">เมนู<span class="mark">แนะนำ</span></h2>
+        </div>
+        <img class="art menu-art" src="./assets/art/roll-smile.png" width="444" height="231" alt="" aria-hidden="true" loading="lazy" decoding="async">
       </div>
-      <p id="option-error" class="error" aria-live="polite" hidden></p>
-      <button id="add-item" class="primary cart-action" type="submit">
-        <span>เพิ่มลงตะกร้า</span>
-        <span id="item-total" class="price"></span>
-      </button>
-    </form>
-  </dialog>
+      <ul id="menu-grid" class="menu-grid"></ul>
+      <p class="center"><a class="btn btn-butter" href="./order/">ดูเมนูทั้งหมด</a></p>
+    </div>
+  </section>
 
-  <dialog id="cart-sheet" aria-labelledby="cart-title">
-    <div class="sheet-heading">
-      <h2 id="cart-title">สรุปรายการ</h2>
-      <button class="close" type="button" aria-label="ปิด" autofocus>×</button>
+  <section class="making" aria-labelledby="making-title">
+    <div class="scallop scallop-top scallop-cream" aria-hidden="true"></div>
+    <div class="wrap making-inner">
+      <div class="section-head making-head reveal">
+        <div>
+          <p class="eyebrow">จากหน้าเตา</p>
+          <h2 id="making-title">กว่าจะเป็นโตเกียว<span class="mark">หนึ่งชิ้น</span></h2>
+        </div>
+        <div class="making-art" aria-hidden="true">
+          <img class="art" src="./assets/art/bowl.png" width="416" height="331" alt="" aria-hidden="true" loading="lazy" decoding="async">
+          <img class="art" src="./assets/art/whisk.png" width="284" height="442" alt="" aria-hidden="true" loading="lazy" decoding="async">
+        </div>
+      </div>
+
+      <ol class="steps">
+        <li class="step-card reveal">
+          <div class="step-photo">
+            <div class="frame step-frame">
+              <img src="./assets/photo/batter.jpg" width="720" height="900" alt="แป้งขนมโตเกียวกำลังถูกตีในโถ" loading="lazy" decoding="async">
+            </div>
+            <span class="step-num" aria-hidden="true">1</span>
+          </div>
+          <p class="step-caption">ตีแป้งจนเนียน</p>
+        </li>
+        <li class="step-card reveal">
+          <div class="step-photo">
+            <div class="frame step-frame">
+              <img src="./assets/photo/making-cream.jpg" width="720" height="900" alt="แผ่นแป้งขนมโตเกียวบนเตา" loading="lazy" decoding="async">
+            </div>
+            <span class="step-num" aria-hidden="true">2</span>
+          </div>
+          <p class="step-caption">ละเลงแป้งบนเตาร้อน</p>
+        </li>
+        <li class="step-card reveal">
+          <div class="step-photo">
+            <div class="frame step-frame">
+              <img src="./assets/photo/making-sweet.jpg" width="720" height="900" alt="กำลังตักไส้ครีมลงบนแผ่นแป้ง" loading="lazy" decoding="async">
+            </div>
+            <span class="step-num" aria-hidden="true">3</span>
+          </div>
+          <p class="step-caption">ใส่ไส้แน่น ๆ ทั้งหวานและคาว</p>
+        </li>
+        <li class="step-card reveal">
+          <div class="step-photo">
+            <div class="frame step-frame">
+              <img src="./assets/photo/split-roll.jpg" width="720" height="900" alt="ขนมโตเกียวผ่าครึ่งเห็นไส้แน่น" loading="lazy" decoding="async">
+            </div>
+            <span class="step-num" aria-hidden="true">4</span>
+          </div>
+          <p class="step-caption">ม้วนร้อน ๆ ไส้ทะลัก</p>
+        </li>
+      </ol>
     </div>
-    <form id="cart-form" class="sheet-body" novalidate>
-      <fieldset id="cart-controls" class="cart-controls">
-        <div id="cart-lines"></div>
-        <div class="line-between total-row">
-          <strong>ยอดรวม</strong>
-          <strong id="order-total" class="price">฿0</strong>
+    <div class="scallop scallop-bottom scallop-cream" aria-hidden="true"></div>
+  </section>
+
+  <section class="gallery" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <div class="section-head gallery-head reveal">
+        <div>
+          <p class="eyebrow">@studiotokyo.th</p>
+          <h2 id="gallery-title">ของอร่อย<span class="mark">หน้าร้าน</span></h2>
         </div>
-        <div id="customer-fields" class="customer-fields" hidden>
-          <label>เวลารับ <input name="pickup" maxlength="40" placeholder="เช่น 18:30"></label>
-          <label>หมายเหตุ <input name="note" maxlength="200" placeholder="ไม่บังคับ"></label>
-          <button id="send-order" class="primary cart-action" type="submit">
-            <span id="send-label">ส่งออเดอร์</span>
-            <span id="send-total" class="price">฿0</span>
-          </button>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-item reveal">
+          <div class="frame gallery-frame">
+            <img src="./assets/photo/savoury-toppings.jpg" width="720" height="900" alt="ขนมโตเกียวไส้คาวหลายแบบบนเตา" loading="lazy" decoding="async">
+          </div>
+        </figure>
+        <figure class="gallery-item reveal">
+          <div class="frame gallery-frame">
+            <img src="./assets/photo/toast-box.jpg" width="1000" height="1000" alt="แพนเค้กรูปขนมปังในกล่อง" loading="lazy" decoding="async">
+          </div>
+        </figure>
+        <figure class="gallery-item reveal">
+          <div class="frame gallery-frame">
+            <img src="./assets/photo/making-savoury.jpg" width="720" height="900" alt="ไส้หมูสับและไข่ดาวบนเตา" loading="lazy" decoding="async">
+          </div>
+        </figure>
+        <figure class="gallery-item reveal">
+          <div class="frame gallery-frame">
+            <img src="./assets/photo/toast-griddle.jpg" width="720" height="900" alt="แพนเค้กรูปขนมปังบนเตา" loading="lazy" decoding="async">
+          </div>
+        </figure>
+        <figure class="gallery-item reveal">
+          <div class="frame gallery-frame">
+            <img src="./assets/photo/toast-drizzle.jpg" width="720" height="900" alt="แพนเค้กรูปขนมปังราดซอส" loading="lazy" decoding="async">
+          </div>
+        </figure>
+      </div>
+      <div class="gallery-cta reveal">
+        <img class="art gallery-girl" src="./assets/art/girl-book.png" width="320" height="389" alt="" aria-hidden="true" loading="lazy" decoding="async">
+        <a class="btn btn-light" href="https://www.instagram.com/studiotokyo.th/" target="_blank" rel="noopener">ดูเพิ่มเติมใน Instagram</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" class="visit gingham" aria-labelledby="visit-title">
+    <div class="scallop scallop-top scallop-cream" aria-hidden="true"></div>
+    <div class="wrap visit-inner">
+      <div class="visit-wrap">
+        <div class="frame visit-card reveal">
+          <p class="eyebrow">Studio Tokyo</p>
+          <h2 id="visit-title">แวะมาที่<span class="mark">ร้าน</span></h2>
+          <dl class="visit-facts">
+            <div class="visit-fact">
+              <dt>เวลาเปิด</dt>
+              <dd><span id="hours">10:00–18:00</span></dd>
+            </div>
+            <div class="visit-fact">
+              <dt>เวลาทำ</dt>
+              <dd>5–10 นาทีต่อออเดอร์</dd>
+            </div>
+            <div class="visit-fact">
+              <dt>สั่งล่วงหน้า</dt>
+              <dd>ทาง LINE @927nljib</dd>
+            </div>
+          </dl>
+          <div class="visit-actions">
+            <a class="btn btn-primary" href="https://maps.app.goo.gl/bNxkEg5yzmDF8Qm69" target="_blank" rel="noopener">เปิดแผนที่</a>
+            <a class="btn btn-light" href="https://line.me/R/ti/p/%40927nljib" target="_blank" rel="noopener">เพิ่มเพื่อน LINE</a>
+          </div>
         </div>
-      </fieldset>
-      <p id="order-error" class="error" role="alert" hidden></p>
-      <div id="line-fallback" hidden>
-        <p id="line-instructions">เปิดหน้านี้ในแอป LINE เพื่อส่งออเดอร์</p>
-        <a id="open-line" class="primary" aria-describedby="line-instructions">เปิดในแอป LINE</a>
+        <img class="art visit-girl sticker" src="./assets/art/girl-carry.png" width="474" height="447" alt="" aria-hidden="true" loading="lazy" decoding="async">
       </div>
-      <div id="order-result" role="status">
-        <svg class="success-mark" viewBox="0 0 128 116" width="96" aria-hidden="true">
-          <use class="flower" href="#flower" />
-          <path d="m44 61 13 13 27-29" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
-        </svg>
-        <p id="order-status" class="order-status" hidden></p>
-        <p id="mock-status" hidden>โหมดทดลอง: ยังไม่ได้ส่งเข้า LINE จริง</p>
+    </div>
+  </section>
+
+  <section class="delivery" aria-labelledby="delivery-title">
+    <div class="wrap">
+      <div class="delivery-head reveal">
+        <div>
+          <p class="eyebrow">Delivery</p>
+          <h2 id="delivery-title">สั่ง<span class="mark">เดลิเวอรี่</span></h2>
+        </div>
+        <img class="art delivery-car" src="./assets/art/delivery-car.png" width="430" height="365" alt="" aria-hidden="true" loading="lazy" decoding="async">
       </div>
-    </form>
-  </dialog>
+      <p id="delivery-note">สั่งล่วงหน้าทาง LINE แล้วมารับที่ร้านได้เลย</p>
+      <ul id="delivery-links" hidden></ul>
+      <div class="delivery-actions">
+        <a class="btn btn-primary" href="./order/">สั่งโตเกียว</a>
+        <a class="btn btn-light" href="https://line.me/R/ti/p/%40927nljib" target="_blank" rel="noopener">เพิ่มเพื่อน LINE</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="scallop scallop-top scallop-cream" aria-hidden="true"></div>
+    <div class="wrap foot-inner">
+      <svg class="wordmark foot-wordmark" viewBox="0 0 128 116" width="96" height="87" aria-hidden="true" focusable="false">
+        <use class="flower" href="#flower"></use>
+        <text x="64" y="55" font-size="29">studio</text>
+        <text x="64" y="79" font-size="25">Tokyo</text>
+      </svg>
+      <p class="foot-tagline">Filled with happiness</p>
+      <nav class="foot-links" aria-label="โซเชียลมีเดีย">
+        <a href="https://www.facebook.com/profile.php?id=61586319765604" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/studiotokyo.th/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://line.me/R/ti/p/%40927nljib" target="_blank" rel="noopener">LINE</a>
+      </nav>
+      <p class="foot-copy">© 2026 Studio Tokyo</p>
+    </div>
+  </footer>
+
+  <a id="order-bar" class="order-bar" href="./order/" hidden>สั่งโตเกียว</a>
 </body>
 </html>
