@@ -1,0 +1,2006 @@
+{
+  "currency": "THB",
+  "categories": [
+    {
+      "id": "c1",
+      "name": "แนะนำ",
+      "itemIds": [
+        "i1",
+        "i2",
+        "i3",
+        "i4",
+        "i5",
+        "i6",
+        "i7",
+        "i8",
+        "i9"
+      ]
+    },
+    {
+      "id": "c2",
+      "name": "เซตสุดฮิต",
+      "itemIds": [
+        "i10"
+      ]
+    },
+    {
+      "id": "c3",
+      "name": "แพนเค้ก",
+      "itemIds": [
+        "i11",
+        "i8"
+      ]
+    },
+    {
+      "id": "c4",
+      "name": "เมนูใหม่",
+      "itemIds": [
+        "i12",
+        "i13",
+        "i14",
+        "i15",
+        "i16",
+        "i17",
+        "i18",
+        "i19",
+        "i20",
+        "i9"
+      ]
+    },
+    {
+      "id": "c5",
+      "name": "เซต",
+      "itemIds": [
+        "i4",
+        "i5",
+        "i21",
+        "i6"
+      ]
+    },
+    {
+      "id": "c6",
+      "name": "คาว",
+      "itemIds": [
+        "i22",
+        "i23",
+        "i24",
+        "i25",
+        "i26",
+        "i27",
+        "i28",
+        "i29",
+        "i30",
+        "i31",
+        "i32",
+        "i33",
+        "i34",
+        "i7",
+        "i35",
+        "i36",
+        "i37",
+        "i15",
+        "i16",
+        "i17",
+        "i19",
+        "i20"
+      ]
+    },
+    {
+      "id": "c7",
+      "name": "หวาน",
+      "itemIds": [
+        "i1",
+        "i38",
+        "i39",
+        "i40",
+        "i41",
+        "i42",
+        "i43",
+        "i44",
+        "i45",
+        "i46",
+        "i47",
+        "i48",
+        "i49",
+        "i50",
+        "i2",
+        "i51"
+      ]
+    },
+    {
+      "id": "c8",
+      "name": "เมนูพิเศษ",
+      "itemIds": [
+        "i52",
+        "i53",
+        "i3",
+        "i54",
+        "i55",
+        "i18"
+      ]
+    },
+    {
+      "id": "c9",
+      "name": "น้ำ",
+      "itemIds": [
+        "i56",
+        "i57",
+        "i58",
+        "i59",
+        "i60"
+      ]
+    }
+  ],
+  "items": {
+    "i1": {
+      "id": "i1",
+      "name": "คัสตาร์ดฝอยทอง",
+      "price": 20,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/18/ecf8d38c9b3d40499b646cef920df254.jpg",
+      "outOfStock": false,
+      "recommended": true,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i2": {
+      "id": "i2",
+      "name": "ครีมมะพร้าว",
+      "price": 25,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/18/2b43657d18a94339ae8a244a873a7771.jpg",
+      "outOfStock": false,
+      "recommended": true,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i3": {
+      "id": "i3",
+      "name": "ช็อกโกแลตดูไบ",
+      "price": 55,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/18/5a14863849dc488ba8eae6b582ca0473.jpg",
+      "outOfStock": false,
+      "recommended": true,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i4": {
+      "id": "i4",
+      "name": "Original set",
+      "price": 110,
+      "photo": "https://img.wongnai.com/p/400x0/2026/01/15/b9dd9c14f6ed4b28ab1e6a09e3741f06.jpg",
+      "outOfStock": false,
+      "recommended": true,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i5": {
+      "id": "i5",
+      "name": "sweet set",
+      "price": 110,
+      "photo": "https://img.wongnai.com/p/400x0/2026/01/15/50ac48c90edc404cbb11c5247d48b7a8.jpg",
+      "outOfStock": false,
+      "recommended": true,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i6": {
+      "id": "i6",
+      "name": "Set",
+      "price": 115,
+      "photo": "https://img.wongnai.com/p/400x0/2026/01/20/c5ed591dc2c646b1a3b1b8248db5a0e7.jpg",
+      "outOfStock": false,
+      "recommended": true,
+      "options": []
+    },
+    "i7": {
+      "id": "i7",
+      "name": "ผักโขมอบชีส",
+      "price": 35,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/18/fc8ba275af6e496a9c0ae67b6e8b2458.jpg",
+      "outOfStock": false,
+      "recommended": true,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i8": {
+      "id": "i8",
+      "name": "โตเกียวเลือกใส้เอง",
+      "price": 10,
+      "photo": "https://img.wongnai.com/p/400x0/2026/04/02/69abc00b484748e88d861bcf9f75d5a1.jpg",
+      "outOfStock": false,
+      "recommended": true,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ใส้",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "คัสตาร์ด",
+              "add": 10
+            },
+            {
+              "name": "สังขยา",
+              "add": 10
+            },
+            {
+              "name": "ช็อกโกแลต",
+              "add": 20
+            },
+            {
+              "name": "ฝอยทอง",
+              "add": 10
+            },
+            {
+              "name": "กล้วย",
+              "add": 5
+            },
+            {
+              "name": "ข้าวโพด",
+              "add": 10
+            },
+            {
+              "name": "มาชเมลโล่",
+              "add": 10
+            },
+            {
+              "name": "เนยถั่ว",
+              "add": 25
+            },
+            {
+              "name": "นูเทลล่า",
+              "add": 25
+            },
+            {
+              "name": "ไส้กรอก",
+              "add": 10
+            },
+            {
+              "name": "เบค่อน",
+              "add": 10
+            },
+            {
+              "name": "ชีส",
+              "add": 15
+            },
+            {
+              "name": "หมูสับ",
+              "add": 10
+            },
+            {
+              "name": "ปูอัด",
+              "add": 10
+            },
+            {
+              "name": "ไข่",
+              "add": 10
+            },
+            {
+              "name": "ยำสาหร่าย",
+              "add": 30
+            },
+            {
+              "name": "ไข่กุ้ง",
+              "add": 10
+            },
+            {
+              "name": "ผักโขม",
+              "add": 25
+            },
+            {
+              "name": "โอโว่ครั้ช",
+              "add": 25
+            },
+            {
+              "name": "บิชคอฟ",
+              "add": 25
+            }
+          ]
+        }
+      ]
+    },
+    "i9": {
+      "id": "i9",
+      "name": "ขนมปังย่างฉ่ำเนย 8ชิ้น",
+      "price": 50,
+      "photo": "https://img.wongnai.com/p/400x0/2026/11/25/bfc02c23a91b457d8f6d6fbc61749bb5.jpg",
+      "outOfStock": false,
+      "recommended": true,
+      "options": []
+    },
+    "i10": {
+      "id": "i10",
+      "name": "[เซตสุดฮิต] ไข่หมูสับ + ไข่ไส้กรอก + คัสตาร์ด",
+      "price": 70,
+      "photo": "https://img.wongnai.com/p/400x0/2023/11/24/6ea8b79c344343b69ce073d02e5a91a8.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": [
+        {
+          "id": "o1",
+          "name": "คัสตาร์ด - ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        },
+        {
+          "id": "o2",
+          "name": "ไข่หมูสับ - ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        },
+        {
+          "id": "o3",
+          "name": "ไข่ไส้กรอก - ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i11": {
+      "id": "i11",
+      "name": "แพนเค้กหอมเนย",
+      "price": 45,
+      "photo": "https://img.wongnai.com/p/400x0/2026/03/24/6bce03b733e94424ae80a676b941fdb7.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซื้อเพิ่ม",
+          "min": 0,
+          "max": 1,
+          "values": [
+            {
+              "name": "นมข้น",
+              "add": 15
+            },
+            {
+              "name": "คาราเมล",
+              "add": 15
+            },
+            {
+              "name": "คัสตาร์ด",
+              "add": 15
+            },
+            {
+              "name": "สังขยา",
+              "add": 15
+            }
+          ]
+        }
+      ]
+    },
+    "i12": {
+      "id": "i12",
+      "name": "หมูหยอง",
+      "price": 20,
+      "photo": "https://img.wongnai.com/p/400x0/2026/09/15/02da9018e0dc46279ea6603311304d89.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": []
+    },
+    "i13": {
+      "id": "i13",
+      "name": "พริกเผาหมูหยอง",
+      "price": 30,
+      "photo": "https://img.wongnai.com/p/400x0/2026/09/15/2d7d0f53736243928b1598767212e6b6.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": []
+    },
+    "i14": {
+      "id": "i14",
+      "name": "พริกเผาหมูสับ",
+      "price": 25,
+      "photo": "https://img.wongnai.com/p/400x0/2026/09/15/521d657075884f4fbc46292a6977adf2.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": []
+    },
+    "i15": {
+      "id": "i15",
+      "name": "พิซซ่าเบค่อน",
+      "price": 25,
+      "photo": "https://img.wongnai.com/p/400x0/2026/09/15/2d10a019632943769a49b54c4d21837c.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": []
+    },
+    "i16": {
+      "id": "i16",
+      "name": "พิซซ่าไส้กรอก",
+      "price": 25,
+      "photo": "https://img.wongnai.com/p/400x0/2026/09/15/203fe4cad5c749e48f63f8ba308923b6.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": []
+    },
+    "i17": {
+      "id": "i17",
+      "name": "พิซซ่าชีส",
+      "price": 30,
+      "photo": "https://img.wongnai.com/p/400x0/2026/09/15/56fccef1255b4768a701e0596d6d6753.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": []
+    },
+    "i18": {
+      "id": "i18",
+      "name": "ทรัฟเฟิล ไส้กรอก",
+      "price": 35,
+      "photo": "https://img.wongnai.com/p/400x0/2026/09/15/5153fd972cc149b1899e18492ec3e8a9.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": []
+    },
+    "i19": {
+      "id": "i19",
+      "name": "ทรัฟเฟิลชีส",
+      "price": 40,
+      "photo": "https://img.wongnai.com/p/400x0/2026/09/15/bfdab7bfb62f4df2adfe258cc334a9a2.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": []
+    },
+    "i20": {
+      "id": "i20",
+      "name": "ทรัฟเฟิลเบค่อน",
+      "price": 35,
+      "photo": "https://img.wongnai.com/p/400x0/2026/09/15/acb864176f1c4e2ea664fa0a93e3d9e5.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": []
+    },
+    "i21": {
+      "id": "i21",
+      "name": "special set",
+      "price": 130,
+      "photo": "https://img.wongnai.com/p/400x0/2026/01/15/4c2ab0832aa740469bea3f7493890475.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i22": {
+      "id": "i22",
+      "name": "ไข่ชีส",
+      "price": 25,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/18/a387cd1f698b490cbea53536e508a033.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i23": {
+      "id": "i23",
+      "name": "ไข่ไส้กรอก",
+      "price": 20,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/18/03047e01ee3b43af9758115c4692bfb6.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i24": {
+      "id": "i24",
+      "name": "ไข่ปูอัด",
+      "price": 20,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/18/92a5df200a484ced8bc5f4186cf6a99f.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i25": {
+      "id": "i25",
+      "name": "ไข่เบค่อน",
+      "price": 20,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/18/137e87cd62f049d28c6a0b3980bfbced.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i26": {
+      "id": "i26",
+      "name": "ไข่หมูสับ",
+      "price": 20,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/18/3cf2522600614b2da086a89541e1611a.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i27": {
+      "id": "i27",
+      "name": "ชีส",
+      "price": 20,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/18/f2039941b71c421ea00506764a88bec6.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i28": {
+      "id": "i28",
+      "name": "ไข่ 2 ฟอง",
+      "price": 15,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/18/4f81b288f3b34c879badd2fe3a4054d4.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i29": {
+      "id": "i29",
+      "name": "ปูอัด",
+      "price": 15,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/18/380550780e0c49e68055bd5c2096bcc7.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i30": {
+      "id": "i30",
+      "name": "เบค่อน",
+      "price": 15,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/18/ed88176c566e4a80960d4400d9a9b32a.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i31": {
+      "id": "i31",
+      "name": "หมูสับ",
+      "price": 15,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/18/4ef0cae62b444d76afeffc4eb2985bc2.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i32": {
+      "id": "i32",
+      "name": "ไส้กรอก",
+      "price": 15,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/18/352c288e1ce64fbd92e31d18f6dd612c.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i33": {
+      "id": "i33",
+      "name": "เบค่อนชีส",
+      "price": 25,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/18/dfe460a405224e179ac57809eb39668e.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i34": {
+      "id": "i34",
+      "name": "ครีมผักโขม",
+      "price": 25,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/18/ccc9df40bd584587be5010402ee9efc3.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i35": {
+      "id": "i35",
+      "name": "ยำสาหร่าย",
+      "price": 20,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/18/8053437f502e4371aa4a09abfb66879b.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i36": {
+      "id": "i36",
+      "name": "ยำสาหร่ายไข่กุ้ง",
+      "price": 25,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/18/984e995c45f5464e9f93b58b695f0cdf.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i37": {
+      "id": "i37",
+      "name": "ปูอัดไข่กุ้ง",
+      "price": 25,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/18/38cdca8a0fb8420c8d5fc9fc6e957400.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i38": {
+      "id": "i38",
+      "name": "คัสตาร์ด",
+      "price": 15,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/18/3b06177f41304df6a67c37281c3a0080.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i39": {
+      "id": "i39",
+      "name": "คัสตาร์ดกล้วย",
+      "price": 20,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/18/8003ac8304c94bb7903c44ba649b8e52.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i40": {
+      "id": "i40",
+      "name": "สังขยา",
+      "price": 15,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/18/6dba8504f3fa439393d4768ffd76873f.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i41": {
+      "id": "i41",
+      "name": "สังขยาฝอยทอง",
+      "price": 20,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/18/f692d4f8d64b43a190ff9b028f53260b.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i42": {
+      "id": "i42",
+      "name": "สังขยากล้วย",
+      "price": 20,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/18/7977e160cf0041f9b40fb4aa09c8da52.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i43": {
+      "id": "i43",
+      "name": "ช็อกโกแลตเข้มข้น",
+      "price": 20,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/18/649a35bfb4e5455b93c1d5bd19461c76.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i44": {
+      "id": "i44",
+      "name": "ช็อกโกแลตฝอยทอง",
+      "price": 25,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/18/f842dba1cd8a462f88b3a0fe1657a235.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": []
+    },
+    "i45": {
+      "id": "i45",
+      "name": "ช็อกโกแลตกล้วย",
+      "price": 25,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/18/b094e45c7cdf4fa2a3d69c4b48cad383.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i46": {
+      "id": "i46",
+      "name": "ช็อกโกแลตมาสเมลโล่",
+      "price": 25,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/18/914cd4aea8df40bd8e48a70067c411ab.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i47": {
+      "id": "i47",
+      "name": "นูเทลล่า",
+      "price": 25,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/18/7558b48d4db54fc99ebbd650850832f6.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i48": {
+      "id": "i48",
+      "name": "นูเทลล่ากล้วย",
+      "price": 30,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/18/778e46ebb87f406f822bcad0d2b439d8.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i49": {
+      "id": "i49",
+      "name": "นูเทลล่ามาสเมลโล่",
+      "price": 30,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/18/295dead5780248358cd3311fe3c121f2.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i50": {
+      "id": "i50",
+      "name": "นูเทลล่าฝอยทอง",
+      "price": 30,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/18/060121aa74d2444e8cb9e81a8b59b4c1.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i51": {
+      "id": "i51",
+      "name": "เนยถั่ว",
+      "price": 20,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/18/eeb10d61706c40fcba3db5b0586399cc.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i52": {
+      "id": "i52",
+      "name": "บิสคอฟ",
+      "price": 25,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/18/181dc5db4a684419b8e051a3f16f9162.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i53": {
+      "id": "i53",
+      "name": "โอโว้มอล",
+      "price": 25,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/18/0bd10e8384da4ffebc7b5624923b3560.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ซอส",
+          "min": 1,
+          "max": 3,
+          "values": [
+            {
+              "name": "ไม่ใส่",
+              "add": 0
+            },
+            {
+              "name": "นมข้น",
+              "add": 0
+            },
+            {
+              "name": "มะเขือเทศ",
+              "add": 0
+            },
+            {
+              "name": "มายองเนส",
+              "add": 0
+            },
+            {
+              "name": "แม็กกี้พริกไทย",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i54": {
+      "id": "i54",
+      "name": "สเปรชชาเขียว",
+      "price": 30,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/24/e4cec64fcf9d48debc1b2ef5321b139f.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": []
+    },
+    "i55": {
+      "id": "i55",
+      "name": "สเปรชชาไทย",
+      "price": 25,
+      "photo": "https://img.wongnai.com/p/400x0/2025/12/24/0e8af3b46dd04e9899dbddd88e7444d7.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": []
+    },
+    "i56": {
+      "id": "i56",
+      "name": "มัทฉะลาเต้",
+      "price": 85,
+      "photo": "https://img.wongnai.com/p/400x0/2026/01/28/ae5982b1672541c5aa1ba3c152e1be9d.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": [
+        {
+          "id": "o1",
+          "name": "ความหวาน",
+          "min": 1,
+          "max": 1,
+          "values": [
+            {
+              "name": "หวานปกติ",
+              "add": 0
+            },
+            {
+              "name": "หวานน้อย",
+              "add": 0
+            },
+            {
+              "name": "ไม่หวาน",
+              "add": 0
+            }
+          ]
+        }
+      ]
+    },
+    "i57": {
+      "id": "i57",
+      "name": "พีชโซดา",
+      "price": 65,
+      "photo": "https://img.wongnai.com/p/400x0/2026/01/28/fffa24719e4b42dfbe9d0d92193c34ec.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": []
+    },
+    "i58": {
+      "id": "i58",
+      "name": "ยูสุโซดา",
+      "price": 65,
+      "photo": "https://img.wongnai.com/p/400x0/2026/01/28/fc5496df3abb4299aabac2a133b31ae6.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": []
+    },
+    "i59": {
+      "id": "i59",
+      "name": "ดาร์กโกโก้",
+      "price": 65,
+      "photo": "https://img.wongnai.com/p/400x0/2026/01/28/3666c17a8c7545f8ba58f3b47fcc5bf2.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": []
+    },
+    "i60": {
+      "id": "i60",
+      "name": "ชานมไต้หวัน",
+      "price": 65,
+      "photo": "https://img.wongnai.com/p/400x0/2026/01/28/3dcf710ab3834abd837866b26e7bc331.jpg",
+      "outOfStock": false,
+      "recommended": false,
+      "options": []
+    }
+  },
+  "promos": [
+    {
+      "name": "4 แถม1"
+    },
+    {
+      "name": "10ชิ้น แถมน้ำ1แก้ว(โซดา)"
+    }
+  ]
+}
